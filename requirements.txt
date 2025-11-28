@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langgraph
+pypdf
+python-dotenv
+dashscope
+tavily-python
+openai
